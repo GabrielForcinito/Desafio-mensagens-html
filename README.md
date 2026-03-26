@@ -22,3 +22,7 @@ Neste projeto pratiquei:
 - Estrutura básica do HTML
 - Uso de `<p>` (parágrafo)
 - Uso de `<br>` (quebra de linha)
+
+## 👨‍💻 Autor
+
+Gabriel Forcinito
