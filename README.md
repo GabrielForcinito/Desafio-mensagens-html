@@ -1,28 +1,61 @@
 # 🚀 Desafio das Mensagens
-Projeto em HTML desenvolvido para praticar estrutura básica e formatação de texto.
 
 ## 📌 Sobre o projeto
-Este é um projeto simples desenvolvido em HTML com o objetivo de praticar a utilização de parágrafos e quebras de linha.
 
-## 🛠 Tecnologias utilizadas
-- HTML5
+Este projeto foi desenvolvido com o objetivo de praticar a estrutura básica do **HTML**, com foco na utilização de parágrafos, quebras de linha e organização de texto.
 
-## 🎯 Funcionalidade
-O projeto exibe uma sequência de mensagens formatadas utilizando símbolos e quebras de linha.
+---
 
-## 📷 Preview
-<img width="551" height="364" alt="image" src="https://github.com/user-attachments/assets/9f9dbc34-18aa-43c5-a6ae-8527e64c388e" />
+## 📸 Preview
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9f9dbc34-18aa-43c5-a6ae-8527e64c388e" width="80%">
+</p>
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+* HTML5
+
+---
+
+## 🎯 Funcionalidades
+
+* Exibição de mensagens formatadas
+* Uso de parágrafos para organização do texto
+* Aplicação de quebras de linha
+* Estruturação básica de conteúdo em HTML
+
+---
 
 ## 💻 Como executar
-1. Baixe ou clone este repositório
-2. Abra o arquivo `index.html` em seu navegador
+
+### 🔹 Opção 1: Acessar online
+
+Acesse diretamente pelo navegador:
+
+👉 Link disponível na seção **About** do repositório
+
+---
+
+### 🔹 Opção 2: Rodar localmente
+
+1. Clone ou baixe este repositório
+2. Abra o arquivo `index.html` no navegador
+
+---
 
 ## 📚 Aprendizado
-Neste projeto pratiquei:
-- Estrutura básica do HTML
-- Uso de `<p>` (parágrafo)
-- Uso de `<br>` (quebra de linha)
+
+Durante o desenvolvimento deste projeto, foram aplicados os seguintes conceitos:
+
+* Estrutura básica do HTML
+* Uso da tag `<p>` (parágrafo)
+* Uso da tag `<br>` (quebra de linha)
+* Organização de conteúdo textual
+
+---
 
 ## 👨‍💻 Autor
 
